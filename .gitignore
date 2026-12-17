@@ -82,3 +82,6 @@ Resources/Images/Fork
 Resources/Images/_removed
 Resources/onTerminate.json
 /Components
+buildApp.xml
+Settings/buildApp.4DSettings
+Preferences

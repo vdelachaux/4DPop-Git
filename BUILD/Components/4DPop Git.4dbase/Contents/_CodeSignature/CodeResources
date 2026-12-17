@@ -286,11 +286,11 @@
 		</data>
 		<key>Resources/InfoPlist.strings</key>
 		<data>
-		02AdiJ9sVWdWI5FUMHJk1m2E1ss=
+		bE4mupAJMvk/INz3jZJH3lu1rig=
 		</data>
 		<key>Resources/bin/gh</key>
 		<data>
-		5H3uLNhWyG6rdWalM5Dr9jkusZs=
+		5xbPymjOOn390YVnmR4Jb31gKlY=
 		</data>
 		<key>Resources/bin/gh.exe</key>
 		<data>
@@ -298,7 +298,7 @@
 		</data>
 		<key>Resources/bin/git-lfs</key>
 		<data>
-		RPsmlKoiCol7ii4J5gAHKaDmucU=
+		t655KGvOTb5HZOfhiXhCvkKp3Ts=
 		</data>
 		<key>Resources/bin/git-lfs.exe</key>
 		<data>
@@ -354,10 +354,10 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			y4wzWjrqkJrTl7ylCinLIvku2cM=
+			VnAcHRl7s/NIdcTfLCsQu5I1p3Q=
 			</data>
 			<key>requirement</key>
-			<string>identifier "4DPop Git.4DZ" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: Vincent de Lachaux (99U8H5L528)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
+			<string>identifier "4DPop Git.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
 		</dict>
 		<key>Documentation/Blog-4DPop-Git.md</key>
 		<dict>
@@ -583,11 +583,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			WrDFzdG7S0+9NxqByAIhIolMBfE=
+			0gIxx3VzAaqPPSoFzUWp1H2lNzg=
 			</data>
 			<key>hash2</key>
 			<data>
-			cmufwPniRab22P3rHFZyUOp8RpCUT+QadiH9UWdYAzA=
+			45tQ3X/WHimMj7sMjGEQwkG0KfVBHArUFZCraqpoPuM=
 			</data>
 		</dict>
 		<key>Resources/4DPop.json</key>
@@ -1364,22 +1364,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			02AdiJ9sVWdWI5FUMHJk1m2E1ss=
+			bE4mupAJMvk/INz3jZJH3lu1rig=
 			</data>
 			<key>hash2</key>
 			<data>
-			j3iH8EId0qWho1UU159U3CYgSd3KzFoVS+/mcThYABU=
+			RV8d0i5leXefzq2jMeImtQ9N+dNMNvqWDelA2NMR2Dw=
 			</data>
 		</dict>
 		<key>Resources/bin/gh</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			5H3uLNhWyG6rdWalM5Dr9jkusZs=
+			5xbPymjOOn390YVnmR4Jb31gKlY=
 			</data>
 			<key>hash2</key>
 			<data>
-			h0RhQeKqDUtp7yQaO2td5R2Fn1Z4GQBQaC8qtCtbXLs=
+			iUV/parMJ0Bdv1T/gx06jnX07G5dYULXfML43uddWtQ=
 			</data>
 		</dict>
 		<key>Resources/bin/gh.exe</key>
@@ -1397,11 +1397,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			RPsmlKoiCol7ii4J5gAHKaDmucU=
+			t655KGvOTb5HZOfhiXhCvkKp3Ts=
 			</data>
 			<key>hash2</key>
 			<data>
-			ZB0FyTQGQfAjw2gKEW1hpwtKAXa+hlBD+UfMzCJMBN4=
+			TovXTQeX9L55mmXJBI5jaAxEcn4y1uBP+1gFo06M9hE=
 			</data>
 		</dict>
 		<key>Resources/bin/git-lfs.exe</key>
